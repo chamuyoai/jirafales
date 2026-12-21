@@ -1,0 +1,44 @@
+# OS and editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.bak
+
+# Node and deployment output
+node_modules/
+dist/
+build/
+.amplify/
+.aws-sam/
+.serverless/
+coverage/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+.secrets/
+credentials*.json
+token*.json
+*.pem
+*.key
+
+# Local logs and runtime data
+*.log
+*.sqlite*
+chamuyazos/
+/.jirafales/

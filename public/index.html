@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jirafales 0.1.0 — Workshop Ledger</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-left">
+      <p class="eyebrow">CHAMUYO / TEST BENCH · V0.1.0</p>
+      <h1>Jirafales</h1>
+    </div>
+    <div class="masthead-right">
+      <span id="health-stamp" class="stamp pending">CHECKING</span>
+      <p id="health-meta" class="meta">Reading local runtime…</p>
+    </div>
+  </header>
+
+  <section class="status-strip" aria-label="Runtime diagnostics">
+    <div class="stat"><span class="label">Python</span><strong id="st-py">—</strong></div>
+    <div class="stat"><span class="label">Node</span><strong id="st-node">—</strong></div>
+    <div class="stat"><span class="label">Drive Auth</span><strong id="st-auth">—</strong></div>
+    <div class="stat"><span class="label">Modules</span><strong id="st-mods">—</strong></div>
+  </section>
+
+  <main class="workbench">
+    <div class="col-left">
+      <section class="block">
+        <div class="block-head">
+          <h2>01. Runner Bench</h2>
+          <span class="tag">PYTHON STDLIB</span>
+        </div>
+        <div class="btn-row">
+          <button data-task="version">Check pkg version</button>
+          <button data-task="cli_help">CLI --help</button>
+          <button data-task="eval_smoke">Eval --help</button>
+        </div>
+        <pre id="py-output" class="readout">Pick a command to test the Python bridge.</pre>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <h2>02. Google Drive Bus</h2>
+          <span id="drive-tag" class="tag">SERVER OAUTH</span>
+        </div>
+        <p id="drive-hint" class="hint">Tokens stay strictly on the server—nothing sensitive ever touches this browser tab.</p>
+        <div class="btn-row" id="drive-auth-actions">
+          <a id="drive-oauth-link" class="btn-link primary" href="/auth/google">Connect Google Drive</a>
+          <button id="drive-disconnect" type="button" hidden>Disconnect</button>
+          <button id="drive-refresh" type="button">Pull Folder</button>
+        </div>
+        <div class="quick-links">
+          <span class="label">Browse:</span>
+          <button type="button" class="link-btn" data-folder="">Root</button>
+          <button type="button" class="link-btn" data-folder="1SHousm-OWkuFylN40UTjFA4vnijDuZZI">chamuyo/</button>
+          <button type="button" class="link-btn" data-folder="1L_DyCrSkuKVhbDMt2b57G9WpaR-PELSt">results/</button>
+          <button type="button" class="link-btn" data-folder="1Jw1VwJQ31y6LeH94VP_pZtqb0ewAVRei">proposals/</button>
+        </div>
+        <ul id="drive-files" class="ledger-list">
+          <li class="empty">Checking server Drive connection…</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="col-right">
+      <section class="block">
+        <div class="block-head">
+          <h2>03. Package & Evolution Index</h2>
+          <input id="mod-filter" type="search" class="filter" placeholder="Filter modules…" />
+        </div>
+        <div id="evolution-groups" class="groups"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
