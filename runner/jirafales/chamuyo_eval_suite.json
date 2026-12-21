@@ -1,0 +1,496 @@
+{
+  "schema": "chamuyo.eval_suite.v1",
+  "description": "Canonical unversioned 3-split local eval suite for Chamuyo (18 train / 18 selection / 18 holdout, bilingual EN+ES+Spanglish + compound tokens + idiomatic abstentions + pinned regressions).",
+  "cases": [
+    {
+      "name": "train-story-rosario",
+      "input": "Write a short story about a night ferry mechanic in Rosario.",
+      "expected_output": "story-spark",
+      "metadata": {
+        "split": "train",
+        "pinned": true,
+        "category": "single"
+      }
+    },
+    {
+      "name": "train-geogif-retro",
+      "input": "Make a retro 90s GeoCities pixel geogif with twinkling sparkles.",
+      "expected_output": "geogif",
+      "metadata": {
+        "split": "train",
+        "pinned": true,
+        "category": "single"
+      }
+    },
+    {
+      "name": "train-song-bass",
+      "input": "Compose a gritty indie rock song with lyrics and a bass riff groove.",
+      "expected_output": "song-craft",
+      "metadata": {
+        "split": "train",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "train-deslopify-draft",
+      "input": "Deslopify and rewrite this stiff corporate draft without losing its bite.",
+      "expected_output": "deslopify",
+      "metadata": {
+        "split": "train",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "train-ui-dashboard",
+      "input": "Design a tactile brutalist HTML website layout for a vinyl archive.",
+      "expected_output": "ui-architect",
+      "metadata": {
+        "split": "train",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "train-essay-voice",
+      "input": "Write an essay with a sharp thesis on why modern airports all feel identical.",
+      "expected_output": "essay-and-voice",
+      "metadata": {
+        "split": "train",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "train-software-cli",
+      "input": "Build a Python CLI script library with unit tests to parse local logs.",
+      "expected_output": "software-factory",
+      "metadata": {
+        "split": "train",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "train-abstain-hi",
+      "input": "Hey",
+      "expected_output": "none",
+      "metadata": {
+        "split": "train",
+        "pinned": true,
+        "category": "abstention"
+      }
+    },
+    {
+      "name": "sel-coalition-comic-tr",
+      "input": "Give me a 2-page Argentine Spanish comic script about a bakery rivalry with a glossary of regional terms.",
+      "expected_output": "comic-pages+translation-lookup",
+      "metadata": {
+        "split": "selection",
+        "pinned": true,
+        "category": "coalition"
+      }
+    },
+    {
+      "name": "sel-game-buoys",
+      "input": "Prototype a playable single-file HTML canvas puzzle game about sorting tidal buoys.",
+      "expected_output": "game-studio",
+      "metadata": {
+        "split": "selection",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "sel-teardown-pitch",
+      "input": "Tear apart my startup pitch for an AI recipe social network. Be brutally honest.",
+      "expected_output": "idea-teardown",
+      "metadata": {
+        "split": "selection",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "sel-video-storyboard",
+      "input": "Create a 45-second daylight video storyboard sequence of puddle jumpers.",
+      "expected_output": "video-burst",
+      "metadata": {
+        "split": "selection",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "sel-implicit-maker",
+      "input": "What if we made a tiny pocket field guide to nocturnal birds?",
+      "expected_output": "maker-general",
+      "metadata": {
+        "split": "selection",
+        "pinned": false,
+        "category": "implicit_maker"
+      }
+    },
+    {
+      "name": "sel-abstain-clock",
+      "input": "What time is it?",
+      "expected_output": "none",
+      "metadata": {
+        "split": "selection",
+        "pinned": true,
+        "category": "abstention"
+      }
+    },
+    {
+      "name": "sel-translate-slang",
+      "input": "Translate this Rioplatense Spanish slang idiom naturally without textbook stiffness.",
+      "expected_output": "translation-lookup",
+      "metadata": {
+        "split": "selection",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "sel-comic-noir",
+      "input": "Create a 4-page noir comic graphic novel script about a midnight tram.",
+      "expected_output": "comic-pages",
+      "metadata": {
+        "split": "selection",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "hold-abstain-math",
+      "input": "What is 17 * 24?",
+      "expected_output": "none",
+      "metadata": {
+        "split": "holdout",
+        "pinned": true,
+        "category": "abstention"
+      }
+    },
+    {
+      "name": "hold-game-arcade",
+      "input": "Design an arcade puzzle game in single-file HTML canvas with tight levels.",
+      "expected_output": "game-studio",
+      "metadata": {
+        "split": "holdout",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "hold-geogif-implicit",
+      "input": "Turn this idea into an 8-bit dithered pixel retro gif with GeoCities sparkles.",
+      "expected_output": "geogif",
+      "metadata": {
+        "split": "holdout",
+        "pinned": true,
+        "category": "single"
+      }
+    },
+    {
+      "name": "hold-teardown-roast",
+      "input": "Critique and roast this SaaS pitch deck for automated plant watering.",
+      "expected_output": "idea-teardown",
+      "metadata": {
+        "split": "holdout",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "hold-song-chorus",
+      "input": "Write a chorus and raw lyrics for a late-night cumbia track.",
+      "expected_output": "song-craft",
+      "metadata": {
+        "split": "holdout",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "hold-essay-oped",
+      "input": "Draft an op-ed prose article arguing against infinite scroll.",
+      "expected_output": "essay-and-voice",
+      "metadata": {
+        "split": "holdout",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "hold-software-harness",
+      "input": "Refactor this Python eval harness script and add regression tests.",
+      "expected_output": "software-factory",
+      "metadata": {
+        "split": "holdout",
+        "pinned": false,
+        "category": "single"
+      }
+    },
+    {
+      "name": "hold-implicit-sketch",
+      "input": "Could we sketch out a mock up for a neighborhood tool-lending board?",
+      "expected_output": "maker-general",
+      "metadata": {
+        "split": "holdout",
+        "pinned": false,
+        "category": "implicit_maker"
+      }
+    },
+    {
+      "name": "train_idiom_make_sure",
+      "input": "Make sure my flight isn't delayed",
+      "expected_output": "none",
+      "metadata": {
+        "split": "train",
+        "pinned": true
+      }
+    },
+    {
+      "name": "train_idiom_make_note",
+      "input": "Make a note to buy milk",
+      "expected_output": "none",
+      "metadata": {
+        "split": "train",
+        "pinned": true
+      }
+    },
+    {
+      "name": "train_factual_pixar",
+      "input": "How did Pixar make Toy Story?",
+      "expected_output": "none",
+      "metadata": {
+        "split": "train",
+        "pinned": true
+      }
+    },
+    {
+      "name": "train_es_game_armame",
+      "input": "Armame un juego retro en HTML de esquivar empanadas",
+      "expected_output": "game-studio",
+      "metadata": {
+        "split": "train"
+      }
+    },
+    {
+      "name": "train_es_deslopify",
+      "input": "Reescribime este mail para que no suene a robot corporativo",
+      "expected_output": "deslopify",
+      "metadata": {
+        "split": "train"
+      }
+    },
+    {
+      "name": "train_geogif_patagonia",
+      "input": "Make a gif of Patagonia",
+      "expected_output": "geogif",
+      "metadata": {
+        "split": "train"
+      }
+    },
+    {
+      "name": "train_implicit_zine",
+      "input": "I need a 1-page printable zine layout for my coffee shop",
+      "expected_output": "maker-general",
+      "metadata": {
+        "split": "train"
+      }
+    },
+    {
+      "name": "train_es_landing",
+      "input": "Necesito una landing page minimalista para mi cafetera",
+      "expected_output": "ui-architect",
+      "metadata": {
+        "split": "train"
+      }
+    },
+    {
+      "name": "sel_idiom_make_sense",
+      "input": "Make sense of this error log for me",
+      "expected_output": "none",
+      "metadata": {
+        "split": "selection",
+        "pinned": true
+      }
+    },
+    {
+      "name": "sel_lookup_store_hours",
+      "input": "Can you check what time the store closes?",
+      "expected_output": "none",
+      "metadata": {
+        "split": "selection",
+        "pinned": true
+      }
+    },
+    {
+      "name": "sel_short_translate",
+      "input": "Translate 'good morning' to Japanese",
+      "expected_output": "none",
+      "metadata": {
+        "split": "selection"
+      }
+    },
+    {
+      "name": "sel_spanglish_dashboard",
+      "input": "Che, armame un dashboard en React para trackear mis gastos",
+      "expected_output": "ui-architect",
+      "metadata": {
+        "split": "selection"
+      }
+    },
+    {
+      "name": "sel_geogif_svg_glaciers",
+      "input": "Need an interactive SVG map animation of Patagonian glaciers",
+      "expected_output": "geogif",
+      "metadata": {
+        "split": "selection"
+      }
+    },
+    {
+      "name": "sel_deslopify_cold_email",
+      "input": "Polish this cold outreach email—too much fluff and filler",
+      "expected_output": "deslopify",
+      "metadata": {
+        "split": "selection"
+      }
+    },
+    {
+      "name": "sel_voiceover_script",
+      "input": "Turn these messy bullet notes into a 60-second voiceover script",
+      "expected_output": "video-burst",
+      "metadata": {
+        "split": "selection"
+      }
+    },
+    {
+      "name": "sel_tabletop_mechanic",
+      "input": "Help me invent a tabletop board game mechanic around time loops",
+      "expected_output": "game-studio",
+      "metadata": {
+        "split": "selection"
+      }
+    },
+    {
+      "name": "hold_factual_kettle",
+      "input": "Who made the first electric kettle?",
+      "expected_output": "none",
+      "metadata": {
+        "split": "holdout",
+        "pinned": true
+      }
+    },
+    {
+      "name": "hold_factual_interview",
+      "input": "How do you make a good impression in an interview?",
+      "expected_output": "none",
+      "metadata": {
+        "split": "holdout",
+        "pinned": true
+      }
+    },
+    {
+      "name": "hold_inbox_summary",
+      "input": "Summarize my unread emails from today",
+      "expected_output": "none",
+      "metadata": {
+        "split": "holdout"
+      }
+    },
+    {
+      "name": "hold_factual_diff",
+      "input": "What is the difference between REST and GraphQL?",
+      "expected_output": "none",
+      "metadata": {
+        "split": "holdout"
+      }
+    },
+    {
+      "name": "hold_implicit_poster",
+      "input": "Empty canvas—need a retro synthwave poster for Friday's gig",
+      "expected_output": "maker-general",
+      "metadata": {
+        "split": "holdout"
+      }
+    },
+    {
+      "name": "hold_pitch_slide_fix",
+      "input": "My pitch deck opening slide is dead on arrival, fix it",
+      "expected_output": "ui-architect",
+      "metadata": {
+        "split": "holdout"
+      }
+    },
+    {
+      "name": "hold_comic_strip_idea",
+      "input": "Give me a punchy 3-panel comic strip idea about debugging at 2am",
+      "expected_output": "comic-pages",
+      "metadata": {
+        "split": "holdout"
+      }
+    },
+    {
+      "name": "hold_es_rock_lyrics",
+      "input": "Escribime una letra de rock nacional sobre un bondi a las 4am",
+      "expected_output": "song-craft",
+      "metadata": {
+        "split": "holdout"
+      }
+    },
+    {
+      "name": "train_idiom_appointment",
+      "input": "Make an appointment with my dentist for Tuesday",
+      "expected_output": "none",
+      "metadata": {
+        "split": "train",
+        "pinned": true
+      }
+    },
+    {
+      "name": "train_manga_4panel",
+      "input": "Sketch a 4-panel manga gag about a cat stepping on a mechanical keyboard",
+      "expected_output": "comic-pages",
+      "metadata": {
+        "split": "train"
+      }
+    },
+    {
+      "name": "sel_idiom_reservation",
+      "input": "Make a reservation for two at 7pm",
+      "expected_output": "none",
+      "metadata": {
+        "split": "selection",
+        "pinned": true
+      }
+    },
+    {
+      "name": "sel_readme_buzzword",
+      "input": "My README reads like a buzzword bingo card—rewrite it human",
+      "expected_output": "deslopify",
+      "metadata": {
+        "split": "selection"
+      }
+    },
+    {
+      "name": "hold_factual_quixote",
+      "input": "Who wrote Don Quixote?",
+      "expected_output": "none",
+      "metadata": {
+        "split": "holdout",
+        "pinned": true
+      }
+    },
+    {
+      "name": "hold_geogif_oregon_radar",
+      "input": "Animate a looping pixel-art radar sweep of the Oregon coast",
+      "expected_output": "geogif",
+      "metadata": {
+        "split": "holdout"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "chamuyo.gravity_repulsion_bank.v1",
+  "version": "3.1.0",
+  "provenance": "starter_curated_replace_with_live_diversity_sweep",
+  "domains": {
+    "web-apps": {
+      "banned_default_terms": [
+        "hero-gradient",
+        "purple-neon-glow",
+        "glassmorphism-card-grid",
+        "elevate-your-workflow",
+        "seamless-experience",
+        "unlock-potential",
+        "modern-saas-dashboard",
+        "lucide-icon-row",
+        "three-column-pricing",
+        "footer-newsletter-cta"
+      ],
+      "turn1_shortcut": "Lock the single sharpest centerpiece interaction or tool first; build the layout shell strictly to serve it with zero generic SaaS hero or card-grid wrapper."
+    },
+    "visual-posters": {
+      "banned_default_terms": [
+        "cream-brochure-background",
+        "teal-orange-hdr",
+        "floating-sparkles",
+        "symmetric-twin-props",
+        "plastic-skin-sheen",
+        "gibberish-neon-signage",
+        "generic-stock-sunrise",
+        "fake-temple-backdrop",
+        "pastel-minimal-serif"
+      ],
+      "turn1_shortcut": "Commit to one bold physical print medium (risograph, dark screenprint, cut-paper collage, or woodblock) with broken symmetry and resting negative space."
+    },
+    "stories-and-comics": {
+      "banned_default_terms": [
+        "chosen-one",
+        "neon-rain-alley",
+        "whispered-quietly",
+        "heart-pounding",
+        "ancient-prophecy",
+        "mirrors-their-soul",
+        "good-vs-evil-monologue",
+        "cloned-background-extras",
+        "info-dump-opener"
+      ],
+      "turn1_shortcut": "Open mid-friction with a non-moral conflict (logistics, pride, bad timing, or incompatible aesthetics) and let physical props carry the subtext."
+    }
+  }
+}
